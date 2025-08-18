@@ -128,7 +128,19 @@ LambdaClass is a company with high technical content, but this knowledge must be
 While this document aims to be useful, organized, and verified, it is important to note that knowledge and wisdom must be challenged, evaluated, and modified over time. 
 The ideas in these pages are not set in stone but are constantly being assessed and seeking to be refuted or improved.
 
-c.f. [The Hacker Manifesto](http://phrack.org/issues/7/3.html). 
+> c.f. [The Hacker Manifesto](http://phrack.org/issues/7/3.html). 
+
+Many of the values we elaborate on stem from a central truth: our work only matters if it can be trusted.
+
+We are part of a global effort to build open, secure, and equitable digital infrastructure—systems that may outlast us and serve people we'll never meet. That reach gives us both influence and responsibility: every decision we make must reflect precision, respect, and honesty.
+
+We work on technologies that manage sensitive data, financial transactions, and trustless environments—tools that are redefining how information, value, and identity are handled worldwide. The choices we make ripple far beyond LambdaClass, directly affecting security, privacy, and access to information.
+
+In the fields of blockchain, cryptography, and decentralized systems, maintaing trust is a foundational and non-negotiable principle. 
+A single careless action can erode confidence not just in one project, but in the entire ecosystem that depends on it.
+
+When we ask people to trust the systems we create, we are also asking them to trust us. 
+That trust is earned only when every member of our team acts with integrity, safeguards information, and approaches their work with professionalism.
 
 #### Attitude
 Attitude is how you feel, think, and what you believe regarding something, in other words, these things determine how you approach it.
@@ -260,9 +272,11 @@ If you're in that situation you should always remember a few key things:
 
 #### Professionalism and Ethics
 
+When setting out to "hack the planet", a discussion about professionalism may seem out of place.
+
 While we offer a youthful, relaxed, and collaborative environment, professionalism and ethics are non-negotiable, regardless of whether you're 18 or 40.
 
-This means:
+In short this means:
 - Treating colleagues, workspaces, and shared resources with respect.
 - Delivering high-quality work and taking ownership of responsibilities.
 - Protecting confidential information—never sharing or selling it to competitors.
