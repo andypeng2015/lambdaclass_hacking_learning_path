@@ -11,7 +11,7 @@
       - [Principles for success and teamwork philosophy](#principles-for-success-and-teamwork-philosophy)
       - [Your relationship with others and work hierarchy](#your-relationship-with-others-and-work-hierarchy)
         - [Working on client projects](#working-on-client-projects)
-      - [Ethics](#ethics)
+      - [Professionalism and Ethics](#professionalism-and-ethics)
     - [Practices at Lambda](#practices-at-lambda)
       - [Development processes and workflows](#development-processes-and-workflows)
       - [Design and coding standards](#design-and-coding-standards)
@@ -258,7 +258,22 @@ If you're in that situation you should always remember a few key things:
 - Your work relation is with Lambda, not with the client so expect to get feedback from your Lambda's Tech Lead and Project Manager and not from the client, don't ask for it either.
 - The relationship between Lambda and the client is managed by the Tech Leads and Project Managers. If someone from the client side makes a request to you personally via DM please contact your Tech Lead and Project Manager about it. Make sure your Teach Lead and Project Manager are in the loop for all relevant information.
 
-#### Ethics
+#### Professionalism and Ethics
+
+While we offer a youthful, relaxed, and collaborative environment, professionalism and ethics are non-negotiable, regardless of whether you're 18 or 40.
+
+This means:
+- Treating colleagues, workspaces, and shared resources with respect.
+- Delivering high-quality work and taking ownership of responsibilities.
+- Protecting confidential information—never sharing or selling it to competitors.
+- Respecting intellectual property and crediting others' contributions.
+- Asking when in doubt: if someone requests information, verify with your manager before responding.
+
+
+
+
+
+
 A lot can be said about ethics, both in general terms and as applied to computer science, engineering, and their industrial applications, but a few basic things must be spelled out:
 - Stealing, in any way, is explicitly forbidden and is grounds for immediate dismissal. This include stealing software from other projects, open source or not, without attribution or credit.
 - Times are changing fast, and we always encourage trying out new tools, but at Lambda, using code provided by AI or LLMs is stricly forbidden. You can still use LLMs for other purposes, but copilot-style integrations which write code for you are a net loss, as they are not accountable regarding where they get their inspiration from and do not understand code licensing issues.
