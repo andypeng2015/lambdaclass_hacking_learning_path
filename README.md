@@ -271,27 +271,39 @@ If you're in that situation you should always remember a few key things:
 - The relationship between Lambda and the client is managed by the Tech Leads and Project Managers. If someone from the client side makes a request to you personally via DM please contact your Tech Lead and Project Manager about it. Make sure your Teach Lead and Project Manager are in the loop for all relevant information.
 
 #### Professionalism and Ethics
+Just reading this subsection title, you can feel your eyes rolling back into your head. What does an attitude of "hack the planet" have to do with the words "professionalism" and "ethics"?
 
-When setting out to "hack the planet", a discussion about professionalism may seem out of place.
+Well, the lone hacker may be romantic, but great things only come from working together. At Lambda, we foster a youthful, relaxed, and collaborative environment to make sure that we _can_ work together, and _because_ of this professionalism and ethics are non-negotiable, whether you're 18 or 40. 
 
-While we offer a youthful, relaxed, and collaborative environment, professionalism and ethics are non-negotiable, regardless of whether you're 18 or 40.
+We'll elaborate, but a tl;dr boils down to:
 
-In short this means:
-- Treating colleagues, workspaces, and shared resources with respect.
-- Delivering high-quality work and taking ownership of responsibilities.
-- Protecting confidential information—never sharing or selling it to competitors.
-- Respecting intellectual property and crediting others' contributions.
-- Asking when in doubt: if someone requests information, verify with your manager before responding.
-
-
-
-
-
-
-A lot can be said about ethics, both in general terms and as applied to computer science, engineering, and their industrial applications, but a few basic things must be spelled out:
+- Work towards making your environment better than the way you found it. This ranges from cleaning tableware used at the office to helping others with your strengths.
+- Deliver high-quality work and taking ownership of responsibilities.
+- Safeguard confidential information — never share or sell it to competitors. If you're unsure whether something can be disclosed, always check with your manager first.
+- Respecting intellectual property, crediting others' contributions, and protecting confidential information—never sharing or selling it to competitors.
 - Stealing, in any way, is explicitly forbidden and is grounds for immediate dismissal. This include stealing software from other projects, open source or not, without attribution or credit.
 - Times are changing fast, and we always encourage trying out new tools, but at Lambda, using code provided by AI or LLMs is stricly forbidden. You can still use LLMs for other purposes, but copilot-style integrations which write code for you are a net loss, as they are not accountable regarding where they get their inspiration from and do not understand code licensing issues.
-- Work towards making your environment better than the way you found it. This ranges from cleaning tableware used at the office to helping others with your strengths.
+
+As all things, this is learned over time, with experience, and from others.
+If you are ever in doubt, ask your managers, tech leads, and mentors.
+
+So what _is_ professionalism?
+
+Professional behavior is being considerate, formal and focused. In other words, putting constraints on behavior to enable something else. What exactly?
+A professional attitude makes you trustworthy and reliable. Clients and colleagues prefer to work with people who are polite and dependable.
+When you are known as somebody who is reliable, you’re more likely to be given added responsibilities and opportunities, and can make faster progress in your career. 
+
+Some of the most professional traits:
+
+- Self-awareness of your behavior: the most important part of creating a professional reputation is showing you behave well when at work. Every workplace has different rules, guidelines and culture, and may be more or less relaxed, but some tips that are universally applicable are:
+  - Be aware of others' personal boundaries.
+  - Remain calm and unemotional. 
+  - Be punctual when coming to work, arriving at meetings or joining calls, to respect other's time. 
+- Excellent communication: misunderstandings lead to lost productivity, so a professional always makes the effort to be understood.
+- Honesty: Be open and honest, even during difficult conversations. Being able to confront people directly, rather than share your grievances about them with other people, is important in maintaining a professional attitude. 
+- Integrity: Always tell the truth. Personal accountability is owning the outcomes of your decisions, and closely related to honesty and integrity. Although you should try to do your best, everyone makes mistakes. When you do, take responsibility and offer ways to fix errors and prevent them in the future will help colleagues and supervisors maintain their trust in you. 
+- Be respectful to others: treating others with respect and kindness is part of getting your ideas across, regardless of who you are interacting with. You don't have to like everyone, or be liked by everyone, but you do have to treat them well, no matter what their role is. Respecting others also includes supporting them when they need it and being generally helpful, since thus furthers the group's goals, not individuals'. 
+- Competency and a strong work ethic: Being highly skilled may be the first thing one thinks of of a professional. To be dependable one first needs to be capable, so as not to leave others picking up the slack or doing more than their share of the work. Over time, it is also expected that keeping knowledge and skill up to date is also expectd of a professional. No amount of highly specialized knowledge will compensate for this. Check your work for any errors before submitting it.
 
 ### Practices at Lambda
 
