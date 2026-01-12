@@ -1,8 +1,11 @@
 # LambdaClass Hacking Learning Path
 
+⚠️ If you are applying to LambdaClass' Engineering Residency you've to complete this [learning path](https://github.com/lambdaclass/engineering_residency) ⚠️
+
 ## Table of Contents
 
 - [LambdaClass Hacking Learning Path](#lambdaclass-hacking-learning-path)
+  - [Table of Contents](#table-of-contents)
   - [Introduction](#introduction)
   - [Part I The Foundation](#part-i-the-foundation)
     - [Our Worldview and Company Culture](#our-worldview-and-company-culture)
@@ -30,6 +33,7 @@
       - [Software Engineering](#software-engineering)
         - [Complexity and KISS (Do The Simplest Thing That Could Possibly Work)](#complexity-and-kiss-do-the-simplest-thing-that-could-possibly-work)
       - [The Unix Philosophy](#the-unix-philosophy)
+    - [Worse is Better](#worse-is-better)
       - [Linux](#linux)
         - [How to try some commands in MacOS with a VM](#how-to-try-some-commands-in-macos-with-a-vm)
       - [Networking and SSH](#networking-and-ssh)
@@ -43,10 +47,21 @@
       - [SQL and PostgreSQL](#sql-and-postgresql)
       - [Redis](#redis)
   - [Part II Specific Topics](#part-ii-specific-topics)
+    - [JavaScript](#javascript)
     - [Python](#python)
     - [The BEAM Ecosystem](#the-beam-ecosystem)
       - [Elixir](#elixir)
-      - [Erlang](#Erlang)
+        - [Useful libraries, dependencies and tools](#useful-libraries-dependencies-and-tools)
+        - [Presentations](#presentations)
+        - [Phoenix](#phoenix)
+        - [OpenAPI](#openapi)
+        - [ExCheck (QuickCheck)](#excheck-quickcheck)
+        - [Project](#project)
+      - [Erlang](#erlang)
+        - [Useful articles:](#useful-articles)
+        - [Internals:](#internals)
+        - [Useful libraries, dependencies and tools](#useful-libraries-dependencies-and-tools-1)
+        - [Some coding guidelines](#some-coding-guidelines)
       - [Gleam](#gleam)
     - [Rust](#rust)
       - [Exercise - Game of Life](#exercise---game-of-life)
@@ -58,14 +73,13 @@
       - [AWS and other cloud providers](#aws-and-other-cloud-providers)
       - [Kubernetes](#kubernetes)
     - [Functional Programming](#functional-programming)
-      - [Referential Transparency](#referential-transparency)
-      - [Immutability](#immutability)
-      - [Functions as first-class citizens](#functions-as-first-class-citizens)
     - [Distributed Systems](#distributed-systems)
       - [Designing Data-Intensive Applications](#designing-data-intensive-applications)
+      - [CRDTs](#crdts)
     - [Observability](#observability)
     - [Performance Engineering](#performance-engineering)
       - [Algorithmics](#algorithmics)
+      - [Data-Oriented Design](#data-oriented-design)
     - [Machine Learning](#machine-learning)
     - [Gaming](#gaming)
     - [General Cryptography](#general-cryptography)
@@ -94,6 +108,8 @@
 
 ---
 ## Introduction
+
+⚠️ If you are applying to LambdaClass' Engineering Residency you've to complete this [learning path](https://github.com/lambdaclass/engineering_residency) ⚠️
 
 > You can choose a life of ease and comfort or you can choose a life of service and adventure. When you're 90, which one of those things do you think you'll be more proud of? - Jeff Bezos
 
