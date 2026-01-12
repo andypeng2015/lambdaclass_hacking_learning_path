@@ -158,6 +158,16 @@ A single careless action can erode confidence not just in one project, but in th
 When we ask people to trust the systems we create, we are also asking them to trust us. 
 That trust is earned only when every member of our team acts with integrity, safeguards information, and approaches their work with professionalism.
 
+When we ask people to trust the systems we create, we are also asking them to trust us. 
+That trust is earned only when every member of our team acts with integrity, safeguards information, and approaches their work with professionalism.
+
+One of Lambda's core goals is the betterment of society via technology, and cryptography (and soon AI) are central to these goals.
+- [Ergodic Group: Thesis](https://ergodicgroup.com/#thesis)
+- [Ergodic Group: Theory](https://ergodicgroup.com/theory.html)
+- [Lambda Crypto Doctrine](https://blog.lambdaclass.com/lambda-crypto-doctrine/)
+- [Transforming the Future with Zero-Knowledge Proofs, Fully Homomorphic Encryption and new Distributed Systems algorithms](https://blog.lambdaclass.com/transforming-the-future-with-zero-knowledge-proofs-fully-homomorphic-encryption-and-new-distributed-systems-algorithms/)
+- [Ethereum Series](https://federicocarrone.com/series/ethereum/)
+
 #### Attitude
 Attitude is how you feel, think, and what you believe regarding something, in other words, these things determine how you approach it.
 
